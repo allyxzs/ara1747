@@ -1,0 +1,8 @@
+{
+  "trek_km": 24,
+  "bike_km": 62,
+  "paddle_km": 18,
+  "team_size": 4,
+  "transition_min": 12,
+  "cutoff_h": 12
+}
